@@ -15,6 +15,7 @@ static int get_health_pkt(void *dat) {
   health->ignition_line_pkt = (uint8_t)(harness_check_ignition());
   health->ignition_can_pkt = ignition_can;
 
+  health->lateral_controls_allowed_pkt = lateral_controls_allowed;
   health->controls_allowed_pkt = controls_allowed;
   health->safety_tx_blocked_pkt = safety_tx_blocked;
   health->safety_rx_invalid_pkt = safety_rx_invalid;
